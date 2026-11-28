@@ -81,7 +81,7 @@ description: Research, publications, talks, service, and awards of Jiale Cheng, 
 <p class="authors"><strong>Jiale Cheng</strong>, Nan Liu, Wei Kang</p>
 <p class="venue">
   Published in <em>Entropy</em><small>, vol. 25, no. 4, article 625, 2023</small><br>
-  <strong class="featured-paper">Feature Paper</strong> in the Special Issue “<a href="https://www.mdpi.com/journal/entropy/special_issues/inf_coding">Advances in Information and Coding Theory</a>”
+  <strong class="publication-label">Feature Paper</strong> and <strong class="publication-label">Editor’s Choice</strong> in the Special Issue: “<a href="https://www.mdpi.com/journal/entropy/special_issues/inf_coding">Advances in Information and Coding Theory</a>”
 </p>
 <div class="pub-links"><a href="https://doi.org/10.3390/e25040625">Paper ↗</a></div>
 </li>

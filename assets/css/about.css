@@ -233,7 +233,7 @@ html.about-theme {
   font-size: 0.8rem;
 }
 
-.featured-paper {
+.publication-label {
   color: var(--about-ink);
   font-weight: 700;
 }
