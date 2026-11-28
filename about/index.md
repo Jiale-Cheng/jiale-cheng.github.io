@@ -31,7 +31,7 @@ description: Research, publications, talks, service, and awards of Jiale Cheng, 
   <ul class="news">
     <li>
       <time datetime="2026-11">Nov 2026</time>
-      <div>New preprint: <a href="https://arxiv.org/abs/2611.02281">Near-Quadratic Error-Free Graph Matching above Otter's Threshold via Approximate Local Tree Correlation Testing</a>. Submitted.</div>
+      <div>New preprint: <a href="https://arxiv.org/abs/2611.02281">Near-Quadratic Error-Free Graph Matching above Otter's Threshold via Approximate Local Tree Correlation Testing</a>. In submission.</div>
     </li>
     <li>
       <time datetime="2026-10">Oct 2026</time>
@@ -43,7 +43,7 @@ description: Research, publications, talks, service, and awards of Jiale Cheng, 
     </li>
     <li>
       <time datetime="2026-07">Jul 2026</time>
-      <div>New preprint: <a href="https://arxiv.org/abs/2607.09087">Achieving Almost Exact Recovery in Almost Quadratic Time: Rank-Based Graph Matching via Local Tree Correlation Tests</a>. Submitted to <strong>ACM SIGMETRICS 2027</strong>.</div>
+      <div>New preprint: <a href="https://arxiv.org/abs/2607.09087">Achieving Almost Exact Recovery in Almost Quadratic Time: Rank-Based Graph Matching via Local Tree Correlation Tests</a>. In submission to <strong>ACM SIGMETRICS 2027</strong>.</div>
     </li>
   </ul>
 </section>
@@ -55,7 +55,7 @@ description: Research, publications, talks, service, and awards of Jiale Cheng, 
 <span class="pub-number" aria-hidden="true">[1]</span>
 <h3><a href="https://arxiv.org/abs/2611.02281">Near-Quadratic Error-Free Graph Matching above Otter's Threshold via Approximate Local Tree Correlation Testing</a></h3>
 <p class="authors"><strong>Jiale Cheng</strong>, Ziao Wang, Lei Ying</p>
-<p class="venue"><small>Submitted.</small></p>
+<p class="venue"><small>In submission.</small></p>
 <div class="pub-links"><a href="https://arxiv.org/abs/2611.02281">arXiv ↗</a><a href="https://arxiv.org/pdf/2611.02281">PDF ↗</a></div>
 </li>
 <li class="pub">
