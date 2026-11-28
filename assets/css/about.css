@@ -218,16 +218,14 @@ html.about-theme {
   font-weight: 650;
 }
 
-.about-main .venue,
-.about-main .talk-meta {
+.about-main .venue {
   margin: 0 0 0.45rem;
-  color: var(--about-muted);
-  font-size: 0.825rem;
+  font-size: 0.875rem;
 }
 
-.accepted-venue {
-  color: #247b92;
-  font-weight: 650;
+.venue small {
+  color: #64717c;
+  font-size: 0.8rem;
 }
 
 .featured-paper {
@@ -254,7 +252,9 @@ html.about-theme {
 }
 
 .about-main .talk-meta {
-  margin-bottom: 0;
+  margin: 0;
+  color: var(--about-muted);
+  font-size: 0.825rem;
 }
 
 .about-main .subheading {

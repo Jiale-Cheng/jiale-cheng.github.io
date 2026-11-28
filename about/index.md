@@ -55,35 +55,38 @@ description: Research, publications, talks, service, and awards of Jiale Cheng, 
 <span class="pub-number" aria-hidden="true">[1]</span>
 <h3><a href="https://arxiv.org/abs/2611.02281">Near-Quadratic Error-Free Graph Matching above Otter's Threshold via Approximate Local Tree Correlation Testing</a></h3>
 <p class="authors"><strong>Jiale Cheng</strong>, Ziao Wang, Lei Ying</p>
-<p class="venue">Submitted.</p>
+<p class="venue"><small>Submitted.</small></p>
 <div class="pub-links"><a href="https://arxiv.org/abs/2611.02281">arXiv ↗</a><a href="https://arxiv.org/pdf/2611.02281">PDF ↗</a></div>
 </li>
 <li class="pub">
 <span class="pub-number" aria-hidden="true">[2]</span>
 <h3><a href="https://arxiv.org/abs/2607.09087">Achieving Almost Exact Recovery in Almost Quadratic Time: Rank-Based Graph Matching via Local Tree Correlation Tests</a></h3>
 <p class="authors"><strong>Jiale Cheng*</strong>, Ziao Wang*, Lei Ying</p>
-<p class="venue"><span class="accepted-venue">ACM SIGMETRICS 2027 · Accepted</span></p>
+<p class="venue">
+  To appear in <em>Proceedings of the ACM on Measurement and Analysis of Computing Systems</em><small>, 2026</small><br>
+  To be presented at <em>ACM SIGMETRICS</em><small>, 2027</small>
+</p>
 <div class="pub-links"><a href="https://arxiv.org/abs/2607.09087">arXiv ↗</a><a href="https://arxiv.org/pdf/2607.09087">PDF ↗</a></div>
 </li>
 <li class="pub">
   <span class="pub-number" aria-hidden="true">[3]</span>
   <h3><a href="https://arxiv.org/abs/2412.11496">Capacity of Hierarchical Secure Coded Gradient Aggregation with Straggling Communication Links</a></h3>
   <p class="authors">Qinyi Lu, <strong>Jiale Cheng</strong>, Wei Kang, Nan Liu</p>
-  <p class="venue">Preprint, 2024 (revised 2025)</p>
+  <p class="venue"><small>arXiv preprint, 2024 (revised 2025)</small></p>
   <div class="pub-links"><a href="https://arxiv.org/abs/2412.11496">arXiv ↗</a><a href="https://arxiv.org/pdf/2412.11496">PDF ↗</a></div>
 </li>
 <li class="pub">
 <span class="pub-number" aria-hidden="true">[4]</span>
 <h3><a href="https://doi.org/10.3390/e25040625">On the Asymptotic Capacity of Information Theoretical Privacy-preserving Epidemiological Data Collection</a></h3>
 <p class="authors"><strong>Jiale Cheng</strong>, Nan Liu, Wei Kang</p>
-<p class="venue"><em>Entropy</em>, vol. 25, no. 4, article 625, 2023 &middot; <strong class="featured-paper">Featured Paper</strong></p>
+<p class="venue">Published in <em>Entropy</em><small>, vol. 25, no. 4, article 625, 2023</small> &middot; <strong class="featured-paper">Featured Paper</strong></p>
 <div class="pub-links"><a href="https://doi.org/10.3390/e25040625">Paper ↗</a></div>
 </li>
 <li class="pub">
 <span class="pub-number" aria-hidden="true">[5]</span>
 <h3><a href="https://doi.org/10.1109/TIFS.2022.3201375">The Capacity of Symmetric Private Information Retrieval Under Arbitrary Collusion and Eavesdropping Patterns</a></h3>
 <p class="authors"><strong>Jiale Cheng</strong>, Nan Liu, Wei Kang, Yang Li</p>
-<p class="venue"><em>IEEE Transactions on Information Forensics and Security</em>, vol. 17, pp. 3037–3050, 2022</p>
+<p class="venue">Published in <em>IEEE Transactions on Information Forensics and Security</em><small>, vol. 17, pp. 3037–3050, 2022</small></p>
 <div class="pub-links"><a href="https://doi.org/10.1109/TIFS.2022.3201375">Paper ↗</a></div>
 </li>
 </ol>
