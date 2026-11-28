@@ -63,10 +63,10 @@ description: Research, publications, talks, service, and awards of Jiale Cheng, 
 <h3><a href="https://arxiv.org/abs/2607.09087">Achieving Almost Exact Recovery in Almost Quadratic Time: Rank-Based Graph Matching via Local Tree Correlation Tests</a></h3>
 <p class="authors"><strong>Jiale Cheng*</strong>, Ziao Wang*, Lei Ying</p>
 <p class="venue">
-  To appear in <em>Proceedings of the ACM on Measurement and Analysis of Computing Systems</em><small>, 2026</small><br>
+  To appear in <em>Proceedings of the ACM on Measurement and Analysis of Computing Systems</em><small>, vol. 10, no. 3, article 59, 2026</small><br>
   To be presented at <em>ACM SIGMETRICS</em><small>, 2027</small>
 </p>
-<div class="pub-links"><a href="https://arxiv.org/abs/2607.09087">arXiv ↗</a><a href="https://arxiv.org/pdf/2607.09087">PDF ↗</a></div>
+<div class="pub-links"><a href="https://arxiv.org/abs/2607.09087">arXiv ↗</a><a href="https://arxiv.org/pdf/2607.09087">PDF ↗</a><span>DOI: 10.1145/3857362</span></div>
 </li>
 <li class="pub">
   <span class="pub-number" aria-hidden="true">[3]</span>
