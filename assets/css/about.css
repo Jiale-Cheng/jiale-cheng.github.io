@@ -223,6 +223,11 @@ html.about-theme {
   font-size: 0.875rem;
 }
 
+.venue em {
+  color: var(--about-link);
+  font-weight: 650;
+}
+
 .venue small {
   color: #64717c;
   font-size: 0.8rem;

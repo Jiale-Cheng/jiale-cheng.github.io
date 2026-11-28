@@ -72,14 +72,17 @@ description: Research, publications, talks, service, and awards of Jiale Cheng, 
   <span class="pub-number" aria-hidden="true">[3]</span>
   <h3><a href="https://arxiv.org/abs/2412.11496">Capacity of Hierarchical Secure Coded Gradient Aggregation with Straggling Communication Links</a></h3>
   <p class="authors">Qinyi Lu, <strong>Jiale Cheng</strong>, Wei Kang, Nan Liu</p>
-  <p class="venue"><small>arXiv preprint, 2024 (revised 2025)</small></p>
+  <p class="venue">arXiv preprint, 2024 (revised 2025)</p>
   <div class="pub-links"><a href="https://arxiv.org/abs/2412.11496">arXiv ↗</a><a href="https://arxiv.org/pdf/2412.11496">PDF ↗</a></div>
 </li>
 <li class="pub">
 <span class="pub-number" aria-hidden="true">[4]</span>
-<h3><a href="https://doi.org/10.3390/e25040625">On the Asymptotic Capacity of Information Theoretical Privacy-preserving Epidemiological Data Collection</a></h3>
+<h3><a href="https://doi.org/10.3390/e25040625">On the Asymptotic Capacity of Information-Theoretic Privacy-Preserving Epidemiological Data Collection</a></h3>
 <p class="authors"><strong>Jiale Cheng</strong>, Nan Liu, Wei Kang</p>
-<p class="venue">Published in <em>Entropy</em><small>, vol. 25, no. 4, article 625, 2023</small> &middot; <strong class="featured-paper">Featured Paper</strong></p>
+<p class="venue">
+  Published in <em>Entropy</em><small>, vol. 25, no. 4, article 625, 2023</small><br>
+  <strong class="featured-paper">Feature Paper</strong> in the Special Issue “<a href="https://www.mdpi.com/journal/entropy/special_issues/inf_coding">Advances in Information and Coding Theory</a>”
+</p>
 <div class="pub-links"><a href="https://doi.org/10.3390/e25040625">Paper ↗</a></div>
 </li>
 <li class="pub">
