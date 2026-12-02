@@ -1,7 +1,7 @@
 ---
 title: About
 layout: about
-edit: 2026-11-15
+edit: 2026-12-02
 commentable: false
 mathjax: false
 description: Research, publications, talks, service, and awards of Jiale Cheng, a Ph.D. candidate at the University of Michigan.
@@ -21,7 +21,7 @@ description: Research, publications, talks, service, and awards of Jiale Cheng, 
 </div></div>
 <div class="profile-links" aria-label="Contact and academic profiles">
 <a href="mailto:jlcheng@umich.edu"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2" y="4" width="16" height="12" rx="1.5"/><path d="m3 5 7 6 7-6"/></svg>Email</a>
-<a href="{{ '/about/CV-of-Jiale-Cheng.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="CV, November 2026"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2h7l4 4v12H5zM12 2v5h4M8 10h5M8 13h5"/></svg>CV</a>
+<a href="{{ '/about/CV-of-Jiale-Cheng.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="CV, December 2026"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2h7l4 4v12H5zM12 2v5h4M8 10h5M8 13h5"/></svg>CV</a>
 <a href="https://scholar.google.com/citations?user=YAsOVwwAAAAJ" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m1 7 9-4 9 4-9 4zM5 9v5c3 2 7 2 10 0V9M18 8v6"/></svg>Google Scholar</a>
 </div>
 </section>
@@ -29,6 +29,10 @@ description: Research, publications, talks, service, and awards of Jiale Cheng, 
 <section class="about-section" aria-labelledby="news-heading">
   <div class="section-heading"><h2 id="news-heading">News</h2></div>
   <ul class="news">
+    <li>
+      <time datetime="2026-12">Dec 2026</time>
+      <div>Our paper on rank-based graph matching was published in <a href="https://doi.org/10.1145/3857362">Proceedings of the ACM on Measurement and Analysis of Computing Systems</a>.</div>
+    </li>
     <li>
       <time datetime="2026-11">Nov 2026</time>
       <div>New preprint: <a href="https://arxiv.org/abs/2611.02281">Near-Quadratic Error-Free Graph Matching above Otter's Threshold via Approximate Local Tree Correlation Testing</a>. In submission.</div>
@@ -60,13 +64,13 @@ description: Research, publications, talks, service, and awards of Jiale Cheng, 
 </li>
 <li class="pub">
 <span class="pub-number" aria-hidden="true">[2]</span>
-<h3><a href="https://arxiv.org/abs/2607.09087">Achieving Almost Exact Recovery in Almost Quadratic Time: Rank-Based Graph Matching via Local Tree Correlation Tests</a></h3>
+<h3><a href="https://doi.org/10.1145/3857362">Achieving Almost Exact Recovery in Almost Quadratic Time: Rank-Based Graph Matching via Local Tree Correlation Tests</a></h3>
 <p class="authors"><strong>Jiale Cheng*</strong>, Ziao Wang*, Lei Ying</p>
 <p class="venue">
-  To appear in <em>Proceedings of the ACM on Measurement and Analysis of Computing Systems</em><small>, vol. 10, no. 3, article 59, 2026</small><br>
+  Published in <em>Proceedings of the ACM on Measurement and Analysis of Computing Systems</em><small>, vol. 10, no. 3, article 59, 2026</small><br>
   To be presented at <em>ACM SIGMETRICS</em><small>, 2027</small>
 </p>
-<div class="pub-links"><a href="https://arxiv.org/abs/2607.09087">arXiv ↗</a><a href="https://arxiv.org/pdf/2607.09087">PDF ↗</a><span>DOI: 10.1145/3857362</span></div>
+<div class="pub-links"><a href="https://doi.org/10.1145/3857362">Paper ↗</a><a href="https://arxiv.org/abs/2607.09087">arXiv ↗</a><a href="https://arxiv.org/pdf/2607.09087">PDF ↗</a></div>
 </li>
 <li class="pub">
   <span class="pub-number" aria-hidden="true">[3]</span>
